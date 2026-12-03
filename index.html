@@ -134,79 +134,133 @@ main{width:min(calc(100% - 44px),820px)}
 <script>
 const entries = [
   {
-    phrase: "take off", meaning: "набувати популярності, набирати обертів",
-    prompts: [
-      "After a celebrity shared the video, the dance challenge began to ___ on TikTok.",
-      "The podcast was almost unknown until a major newsletter featured it. Then it started to ___."
+    "phrase": "give a lift",
+    "meaning": "підвозити, підкинути",
+    "prompts": [
+      "If the last bus is cancelled, I can ___ to anyone who needs a ride home.",
+      "I have room for one more in my car, so I can ___ to a colleague after the meeting."
     ],
-    alternatives: [2,3,7],
-    why: "Take off тут означає раптово стати популярним. Зверни увагу на момент, після якого про челендж або подкаст дізналася значно більша аудиторія."
+    "alternatives": [
+      2,
+      5,
+      7
+    ],
+    "why": "Give a lift означає підвезти когось машиною. У цих реченнях після виразу вказано, кого саме підвезуть. Також природно сказати give someone a lift."
   },
   {
-    phrase: "boom", meaning: "стрімко зростати, процвітати",
-    prompts: [
-      "With record profits across the industry and new hotels opening every month, the local hospitality sector continues to ___.",
-      "Investment is pouring in, firms are hiring, and the region’s already thriving tech sector is expected to ___ again this year."
+    "phrase": "amusement park",
+    "meaning": "парк розваг",
+    "prompts": [
+      "We spent Saturday riding roller coasters and bumper cars at an ___.",
+      "The birthday plans include an ___ with a Ferris wheel and water rides."
     ],
-    alternatives: [3,4,7],
-    why: "Boom як дієслово описує стрімке зростання або процвітання цілої галузі. Take off часто підкреслює момент, коли нова ідея чи продукт різко набирає популярності."
+    "alternatives": [
+      2,
+      3,
+      6
+    ],
+    "why": "Amusement park — місце з атракціонами. На це вказують американські гірки, оглядове колесо й водні атракціони."
   },
   {
-    phrase: "level up", meaning: "підвищувати рівень, покращувати",
-    prompts: [
-      "I joined a weekend workshop to ___ my photography skills before taking on paid projects.",
-      "She booked weekly conversation lessons to ___ her English before the international conference."
+    "phrase": "attend",
+    "meaning": "відвідувати, бути присутньою",
+    "prompts": [
+      "I signed up to ___ a design conference next Friday.",
+      "Only registered guests can ___ the evening workshop."
     ],
-    alternatives: [0,1,7],
-    why: "Level up можна вжити перед назвою навички, яку хочеш покращити. Це розмовний вираз, який тут означає перейти на вищий рівень."
+    "alternatives": [
+      0,
+      7,
+      8
+    ],
+    "why": "Attend означає бути присутньою на заході. Назва заходу йде відразу після дієслова: attend a conference, attend a workshop."
   },
   {
-    phrase: "uptick", meaning: "зростання, невелике підвищення",
-    prompts: [
-      "After the newsletter went out, the studio saw a slight ___ in class bookings.",
-      "The café noticed a small ___ in weekday orders after adding a lunch menu."
+    "phrase": "horrified",
+    "meaning": "приголомшена, у жаху",
+    "prompts": [
+      "She was ___ to learn that someone had published her private messages online.",
+      "The restaurant owner was ___ by the cruelty shown in the video."
     ],
-    alternatives: [0,2,6],
-    why: "Uptick — іменник. Конструкція a slight uptick in або a small uptick in описує невелике зростання певного показника."
+    "alternatives": [
+      1,
+      4,
+      6
+    ],
+    "why": "Horrified описує сильний шок, жах або огиду від того, що людина дізналася чи побачила. Frightened частіше підкреслює страх перед загрозою."
   },
   {
-    phrase: "chart their own path", meaning: "прокладати власний шлях",
-    prompts: [
-      "Instead of following the career plan their parents had mapped out, the sisters decided to ___.",
-      "Their mentors recommended traditional agency jobs, but the two designers chose to ___ and start a small studio together."
+    "phrase": "accidentally",
+    "meaning": "випадково, ненавмисно",
+    "prompts": [
+      "I ___ sent the draft to the whole team while trying to save it.",
+      "She meant to turn down the volume but ___ switched off the lights."
     ],
-    alternatives: [0,5,7],
-    why: "Chart their own path означає самостійно визначати свій напрям. Their стосується двох людей, які самі вирішують, як будувати кар’єру."
+    "alternatives": [
+      2,
+      3,
+      5
+    ],
+    "why": "Accidentally — прислівник зі значенням «ненавмисно». Людина хотіла зробити одну дію, а випадково зробила іншу."
   },
   {
-    phrase: "off the beaten path", meaning: "подалі від популярних маршрутів",
-    prompts: [
-      "We drove beyond the crowded resort towns and found a tiny coastal village well ___.",
-      "The guide took us to a little-known waterfall far ___, away from the busiest hiking trails."
+    "phrase": "frightened",
+    "meaning": "налякана, перелякана",
+    "prompts": [
+      "The child was ___ of the dark and asked to leave the light on.",
+      "The dog was ___ of the fireworks and hid under the sofa."
     ],
-    alternatives: [4,6,7],
-    why: "Off the beaten path описує маловідоме місце чи маршрут, куди рідко дістаються туристи. Off-season стосується часу поїздки."
+    "alternatives": [
+      4,
+      6,
+      8
+    ],
+    "why": "Frightened of означає «боятися чогось». Тут страх викликають темрява або феєрверки, тому природно сказати frightened of."
   },
   {
-    phrase: "off-season", meaning: "несезон, низький сезон",
-    prompts: [
-      "The island is busiest in July, so we booked our trip for the ___, when hotels are quieter.",
-      "The ski town is packed in winter, but many restaurants close during the ___."
+    "phrase": "cage",
+    "meaning": "клітка",
+    "prompts": [
+      "The vet put the injured bird in a ___ with a small bowl of water.",
+      "The hamster squeezed between the bars of its ___ and hid behind a cupboard."
     ],
-    alternatives: [3,4,5],
-    why: "У виразі the off-season це іменник зі значенням «низький сезон». Слова for the та during the вже є в реченнях, тому в пропуск потрібне лише off-season."
+    "alternatives": [
+      1,
+      4,
+      7
+    ],
+    "why": "Cage — клітка для тварини. Підказки в контексті — птах, хом’як і прути, між якими він проліз."
   },
   {
-    phrase: "get the best value", meaning: "отримувати найкращу вигоду",
-    prompts: [
-      "Compare what each hotel includes before booking. Breakfast and late checkout could help you ___.",
-      "Read what each gym membership includes so you can ___ for your money."
+    "phrase": "let out",
+    "meaning": "випускати, звільняти",
+    "prompts": [
+      "Could you ___ the dog? It’s waiting by the back door and wants to go into the garden.",
+      "The wildlife team opened the carrier to ___ the recovered fox."
     ],
-    alternatives: [1,3,6],
-    why: "Get the best value означає отримати найкраще співвідношення ціни й того, що ти за неї отримуєш. Типове продовження — for your money."
+    "alternatives": [
+      0,
+      2,
+      8
+    ],
+    "why": "Let out означає дати комусь вийти. Тут відчиняють двері або переноску, щоб тварина могла вийти."
+  },
+  {
+    "phrase": "get on well",
+    "meaning": "добре ладнати",
+    "prompts": [
+      "My new flatmate and I ___ because we’re both happy to share the chores.",
+      "The two colleagues ___ despite having very different personalities."
+    ],
+    "alternatives": [
+      0,
+      2,
+      7
+    ],
+    "why": "Get on well описує добрі стосунки між людьми. Якщо називаємо іншу людину, додаємо with: get on well with someone."
   }
 ];
-const orders = [[0,3,2,5,1,6,4,7],[6,2,4,1,7,5,0,3]];
+const orders = [[0,1,2,4,3,6,5,7,8],[6,2,8,4,1,5,0,3,7]];
 const card = document.querySelector("#card");
 let round = 0;
 let position = 0;
@@ -243,8 +297,8 @@ function render(moveFocus = false) {
       <p>${percent === 100 ? "Усі вирази на місці! Спробуй використати кілька з них у власній розмові." :
         "Ти пройшла обидва раунди. Склади по одному власному реченню з виразами для повторення."}</p>
       <div class="report-grid">
-        <section class="report-block"><h3>Правильні відповіді</h3><p class="metric">${total} / 16</p>
-          <p>Вибір виразу · ${scores[0]} із 8<br>Самостійне введення · ${scores[1]} із 8</p></section>
+        <section class="report-block"><h3>Правильні відповіді</h3><p class="metric">${total} / ${entries.length * 2}</p>
+          <p>Вибір виразу · ${scores[0]} із ${entries.length}<br>Самостійне введення · ${scores[1]} із ${entries.length}</p></section>
         <section class="report-block"><h3>Опрацювання матеріалу</h3><p class="metric">${percent}%</p>
           <p>Частка правильних відповідей у двох раундах.</p></section>
         <section class="report-block"><h3>Вирази для повторення</h3>
@@ -253,7 +307,7 @@ function render(moveFocus = false) {
       <button class="primary" type="button">Почати спочатку</button>
     </div>` : `<div class="report">
       <p class="eyebrow">Етап 1 із 2</p><h2 tabindex="-1">Перший раунд пройдено</h2>
-      <p class="metric">${scores[0]} / 8</p><p>Далі впиши ті самі вирази в нових реченнях.</p>
+      <p class="metric">${scores[0]} / ${entries.length}</p><p>Далі впиши ті самі вирази в нових реченнях.</p>
       <div class="actions"><button class="primary" type="button">До другого раунду</button></div>
     </div>`;
     card.querySelector("button").onclick = () => {
@@ -274,8 +328,8 @@ function renderQuestion() {
   const choices = round ? [] : shuffle([...entry.alternatives, index]);
   const [before, after] = entry.prompts[round].split("___");
   const number = String(position + 1).padStart(2, "0");
-  card.innerHTML = `<div class="top"><span>Завдання ${number} / 08</span><span>${scores[round]} правильних</span></div>
-    <progress max="8" value="${position}" aria-label="Виконано в цьому раунді"></progress>
+  card.innerHTML = `<div class="top"><span>Завдання ${number} / ${String(entries.length).padStart(2, "0")}</span><span>${scores[round]} правильних</span></div>
+    <progress max="${entries.length}" value="${position}" aria-label="Виконано в цьому раунді"></progress>
     <div class="spread">
       <div class="prompt">
         <h2 tabindex="-1">${round ? "Згадай і впиши вираз" : "Який вираз пасує до речення?"}</h2>
